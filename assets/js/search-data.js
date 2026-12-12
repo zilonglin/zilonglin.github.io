@@ -82,6 +82,9 @@ ninja.data = [{
           section: "News",},{id: "news-i-will-present-our-recent-acm-imc-2026-study-at-the-2026-central-area-networking-and-security-workshop-cansec-26",
           title: 'I will present our recent ACM IMC 2026 study at the 2026 Central...',
           description: "",
+          section: "News",},{id: "news-honored-to-be-selected-for-umkc-s-2026-2027-funding-for-excellence-ffe-program-thanks-to-the-office-of-research-and-innovation-and-the-research-advisory-council-for-their-support",
+          title: 'Honored to be selected for UMKC’s 2026–2027 Funding for Excellence (FFE) Program! Thanks...',
+          description: "",
           section: "News",},{
         id: 'social-dblp',
         title: 'DBLP',
