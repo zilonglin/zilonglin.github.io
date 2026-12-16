@@ -23,7 +23,7 @@ Besides the standard BibTeX fields, each entry in `papers.bib` can use:
 - `abbr` – venue badge, e.g. `{NDSS'22}`
 - `acceptance_rate` – shown after the venue as "(Acceptance rate: 16.2%)", e.g. `acceptance_rate={16.2%}`
 - `award`, `media` – shown below the venue line
-- `html`, `pdf`, `code`, `video` – buttons
+- `html`, `pdf`, `video`, `github`, `huggingface`, `bilibili` – buttons (`bilibili` takes a Bilibili video link)
 - `preview` – thumbnail in `assets/img/publication_preview/`
 - `selected={true}` – also show on the home page
 

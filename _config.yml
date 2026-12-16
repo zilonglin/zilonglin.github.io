@@ -274,6 +274,7 @@ filtered_bibtex_keywords:
     bibtex_show,
     blog,
     code,
+    bilibili,
     github,
     huggingface,
     google_scholar_id,
