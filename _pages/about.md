@@ -21,10 +21,11 @@ research: true
 awards: true
 education: true
 services: true
+students: true
 teaching: true
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # set to true to show News on the homepage again
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 8 # leave blank to include all the news in the `_news` folder
 ---

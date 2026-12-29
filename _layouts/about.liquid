@@ -99,6 +99,20 @@ layout: default
       </div>
     {% endif %}
 
+    <!-- Students -->
+    {% if page.students %}
+      <h2>
+        <a style="color: inherit">Students</a>
+      </h2>
+      <div class="students">
+        {% capture students_content %}
+          {% include_relative students.md %}
+        {% endcapture %}
+        {% assign students_content = students_content | split: '---' | last %}
+        {{ students_content | markdownify }}
+      </div>
+    {% endif %}
+
     <!-- Education -->
     {% if page.education %}
       <h2>
