@@ -4,8 +4,8 @@ title: Students
 permalink: /students/
 ---
 
-  - Zichen Fan
   - Zihao Wang
+  - Zichen Fan
   - Javier Esteban Calderon Villamil
   - Maung Htoo
   - Kuocheng Wang
